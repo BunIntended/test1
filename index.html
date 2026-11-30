@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beast World 5e — Player Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #14100c; --bg2: #1d1611; --parchment: #f4ead2; --muted: #cbbba0;
+    --gold: #b8860b; --crimson: #8b261d;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { height: 100%; }
+  body {
+    min-height: 100%;
+    background:
+      radial-gradient(ellipse at 50% -10%, rgba(184,134,11,.18), transparent 55%),
+      radial-gradient(rgba(244,234,210,.035) 1px, transparent 0) 0 0 / 24px 24px,
+      var(--bg);
+    color: var(--parchment);
+    font-family: 'Crimson Pro', Georgia, serif;
+    padding: 0 20px 40px;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  header { text-align: center; padding: 64px 0 40px; }
+  .eyebrow { font: 700 11px 'Inter', sans-serif; letter-spacing: .28em; color: var(--gold); text-transform: uppercase; }
+  h1 { font-family: 'Cinzel', Georgia, serif; font-weight: 800; font-size: clamp(30px, 6vw, 52px); letter-spacing: .06em; margin: 12px 0 14px; }
+  .rule { height: 2px; width: min(360px, 70%); margin: 0 auto 18px; background: linear-gradient(90deg, transparent, var(--crimson), var(--gold), var(--crimson), transparent); }
+  header p { font-size: 20px; color: var(--muted); font-style: italic; max-width: 560px; margin: 0 auto; }
+
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    --c: var(--gold);
+    position: relative; display: flex; flex-direction: column; gap: 10px;
+    padding: 26px 24px 22px; border-radius: 10px; text-decoration: none; color: inherit;
+    background: linear-gradient(160deg, var(--bg2), #120e0a);
+    border: 1.5px solid color-mix(in srgb, var(--c) 45%, #000);
+    box-shadow: 0 6px 22px rgba(0,0,0,.45);
+    transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+    overflow: hidden;
+  }
+  .card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--c); }
+  a.card:hover, a.card:focus-visible { transform: translateY(-3px); border-color: var(--c); box-shadow: 0 12px 30px rgba(0,0,0,.6); outline: none; }
+  .icon { font-size: 34px; line-height: 1; }
+  .card h2 { font-family: 'Cinzel', Georgia, serif; font-size: 22px; font-weight: 700; letter-spacing: .04em; }
+  .card p { font-size: 18px; line-height: 1.4; color: var(--muted); flex: 1; }
+  .tag { align-self: flex-start; font: 700 11px 'Inter', sans-serif; letter-spacing: .1em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; background: color-mix(in srgb, var(--c) 22%, transparent); color: color-mix(in srgb, var(--c) 55%, #fff); border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); }
+  .go { font: 700 13px 'Inter', sans-serif; letter-spacing: .06em; color: color-mix(in srgb, var(--c) 60%, #fff); }
+  .wagon { --c: #c0392b; }
+  .naval { --c: #2a8aa0; }
+  .matrix { --c: #3fae6a; }
+  .sheets { --c: #7a7f8c; }
+  .soon { opacity: .62; cursor: not-allowed; border-style: dashed; }
+  .soon .go { color: var(--muted); }
+
+  footer { text-align: center; margin-top: 40px; font: 500 12px 'Inter', sans-serif; color: #8a7b66; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Beast World 5e · Player Edition</div>
+    <h1>The Adventurer’s Hub</h1>
+    <div class="rule"></div>
+    <p>Everything your party needs between sessions. Choose a workshop to begin.</p>
+  </header>
+
+  <main class="grid">
+    <div class="card sheets soon" aria-disabled="true">
+      <div class="icon" aria-hidden="true">📜</div>
+      <h2>Advanced Character Sheets</h2>
+      <p>Update your PC using the sourcebooks available for this campaign.</p>
+      <span class="tag">Coming soon</span>
+    </div>
+
+    <a class="card matrix" href="Dungeon_Master_s_Relationship_Matrix.html">
+      <div class="icon" aria-hidden="true">🕸️</div>
+      <h2>Relationship Matrix</h2>
+      <p>See where your character stands with the NPCs of the realm: your relationship points at a glance.</p>
+      <span class="tag">View only</span>
+      <span class="go">OPEN MATRIX →</span>
+    </a>
+
+    <a class="card wagon" href="Delver_s_Wagon_Garage_for_Players.html">
+      <div class="icon" aria-hidden="true">🛒</div>
+      <h2>Wagon Garage</h2>
+      <p>Build and customize your party’s wagons, then print the sheet.</p>
+      <span class="tag">Customize</span>
+      <span class="go">ENTER GARAGE →</span>
+    </a>
+
+    <a class="card naval" href="Saltmarsh_s_Drydock_for_Players.html">
+      <div class="icon" aria-hidden="true">⚓</div>
+      <h2>Naval Drydocks</h2>
+      <p>Outfit your Folding Boat and your Ship for the open water.</p>
+      <span class="tag">Customize</span>
+      <span class="go">VISIT DRYDOCK →</span>
+    </a>
+  </main>
+
+  <footer>Keep this page in the same folder as the three app files so the links resolve.</footer>
+</div>
+</body>
+</html>
